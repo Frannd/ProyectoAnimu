@@ -1,0 +1,72 @@
+.form-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #121212;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #ff00ff;
+  color: #eee;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-container h1 {
+  text-align: center;
+  color: #ff00ff;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px #ff00ff;
+}
+
+.anime-form input,
+.anime-form textarea {
+  width: 100%;
+  background-color: #1e1e1e;
+  border: 2px solid #ff00ff;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  color: #eee;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  resize: vertical;
+}
+
+.anime-form input::placeholder,
+.anime-form textarea::placeholder {
+  color: #999;
+  font-style: italic;
+}
+
+.anime-form input:focus,
+.anime-form textarea:focus {
+  border-color: #00fff7;
+  box-shadow: 0 0 10px #00fff7;
+  background-color: #222222;
+  color: #fff;
+}
+
+.anime-form textarea {
+  min-height: 100px;
+}
+
+.btn.submit-btn {
+  display: block;
+  width: 100%;
+  background-color: #ff00ff;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.2rem;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 0 12px #ff00ff;
+  user-select: none;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn.submit-btn:hover {
+  background-color: #d400d4;
+  box-shadow: 0 0 20px #ff00ff;
+}

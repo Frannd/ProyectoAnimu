@@ -1,0 +1,102 @@
+.episode-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #121212;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #00fff7;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  color: #eee;
+}
+
+.episode-title {
+  font-size: 2rem;
+  color: #ff00ff;
+  margin-bottom: 25px;
+  text-shadow: 0 0 10px #ff00ff;
+}
+
+/* Responsive video container */
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 */
+  height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 0 20px #00fff7;
+  margin-bottom: 30px;
+}
+
+.video-wrapper iframe.video-iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 12px;
+}
+
+/* Botones */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 12px 22px;
+  font-size: 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  user-select: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: #fff;
+  box-shadow: 0 0 10px #00ffff;
+  background-color: #150050;
+}
+
+.edit-btn {
+  background-color: #7b00ff;
+  box-shadow: 0 0 12px #7b00ff;
+}
+
+.edit-btn:hover {
+  background-color: #5400b0;
+  box-shadow: 0 0 20px #a100ff;
+}
+
+.delete-btn {
+  background-color: #d32f2f;
+  box-shadow: 0 0 12px #ff0040;
+}
+
+.delete-btn:hover {
+  background-color: #9a2424;
+  box-shadow: 0 0 20px #ff0040;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: 600;
+  color: #888;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: #ff00ff;
+  text-decoration: underline;
+}

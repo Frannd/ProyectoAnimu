@@ -1,0 +1,137 @@
+.detail-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #121212;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #ff00ff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #eee;
+}
+
+.title {
+  text-align: center;
+  color: #00fff7;
+  margin-bottom: 20px;
+  text-shadow: 0 0 8px #00fff7;
+}
+
+.detail-image {
+  display: block;
+  max-width: 300px;
+  width: 100%;
+  margin: 0 auto 20px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 0 10px #ff00ff;
+  filter: drop-shadow(0 0 8px #ff00ff);
+}
+
+p {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+strong {
+  color: #ff00ff;
+  text-shadow: 0 0 6px #ff00ff;
+}
+
+.episodes-list {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 25px;
+  display: block; /* asegurar columna */
+}
+
+.episode-item {
+  margin-bottom: 10px;
+}
+
+.episode-item a {
+  color: #00fff7;
+  text-decoration: none;
+  font-weight: 600;
+  text-shadow: 0 0 6px #00fff7;
+}
+
+.episode-item a:hover {
+  text-decoration: underline;
+  color: #00f6f6;
+}
+
+/* Botones */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.btn {
+  padding: 10px 18px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  user-select: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 0 0 8px #ff00ff;
+  color: #fff;
+  background-color: #2a002a;
+}
+
+.add-episode {
+  background-color: #2e7d32;
+  box-shadow: 0 0 10px #00ff00;
+}
+
+.add-episode:hover {
+  background-color: #28a428;
+  box-shadow: 0 0 20px #00ff00;
+  color: #c0ffc0;
+}
+
+.edit-anime {
+  background-color: #1565c0;
+  box-shadow: 0 0 10px #00ffff;
+}
+
+.edit-anime:hover {
+  background-color: #0d3d71;
+  box-shadow: 0 0 20px #00ffff;
+}
+
+.delete-anime {
+  background-color: #d32f2f;
+  box-shadow: 0 0 10px #ff0055;
+  border: none;
+}
+
+.delete-anime:hover {
+  background-color: #9a2424;
+  box-shadow: 0 0 20px #ff0055;
+}
+
+.back-link {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #888;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: #ff00ff;
+  text-decoration: underline;
+}
